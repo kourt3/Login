@@ -31,6 +31,7 @@ Namespace Core.Entity
                 .CreateAt = EntityReflection.CreateAt
                 .Phone = EntityReflection.Phone
                 .Email = EntityReflection.Email
+                .ToExternalID = EntityReflection.ToExternalID
             End With
         End Sub
 
